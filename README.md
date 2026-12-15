@@ -4,7 +4,7 @@
 
 从收藏夹打开一节课，播完就接着看这个收藏夹里的下一节。中途想插看一段演示，也可以让剩下的课按原顺序接着播。
 
-**[下载 APK](https://github.com/HarmoSODA/HyperVideo-release/releases/latest)**　·　**[Vibe Coding 案例｜换了收藏夹，下一条该播什么？](CASE-STUDY.md)**　·　[版本记录](https://github.com/HarmoSODA/HyperVideo-release/releases)
+**[下载 APK](https://github.com/HarmoSODA/HyperVideo-release/releases/latest)**　·　·　[版本记录](https://github.com/HarmoSODA/HyperVideo-release/releases)
 
 <p align="center">
   <img src="assets/library.png" width="29%" alt="首页资料库，三段测试视频按网格排列">
