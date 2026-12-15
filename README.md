@@ -36,6 +36,6 @@
 
 ## 关于这个项目
 
-我是 Dirtyalphabet。我用 Codex 辅助开发 HyperVideo，负责定义播放规则、设计验收场景和判断结果。这个仓库提供安装包、版本说明和[产品复盘](CASE-STUDY.md)，应用源码未公开。
+本仓库为发行版仓库，仅提供安装包、版本说明和[产品复盘](CASE-STUDY.md)，应用源码未公开。
 
 遇到问题可[提交 Issue](https://github.com/HarmoSODA/HyperVideo-release/issues)。请附应用版本、设备型号、系统版本、操作步骤、预期和实际结果。需要日志时可从「设置 → 关于 → 导出运行日志」获取，分享前请隐去个人信息。
