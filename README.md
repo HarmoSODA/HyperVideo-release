@@ -4,30 +4,38 @@
 
 从收藏夹打开一节课，播完自动接着放同一个收藏夹的下一节。中途想插看别处的一段演示，剩下的课仍按原顺序继续。
 
-**[下载最新版 APK](https://github.com/HarmoSODA/HyperVideo-release/releases/latest)**　·　[版本记录](https://github.com/HarmoSODA/HyperVideo-release/releases)　·　[产品复盘](CASE-STUDY.md)
+**[下载已发布的 APK](https://github.com/HarmoSODA/HyperVideo-release/releases/latest)**　·　[v2.1.021 更新说明](release-notes/v2.1.021.md)　·　[版本记录](https://github.com/HarmoSODA/HyperVideo-release/releases)　·　[产品复盘](CASE-STUDY.md)
 
 <p align="center">
-  <img src="assets/library.png" width="29%" alt="首页资料库，三段测试视频按网格排列">
+  <img src="assets/library.png" width="30%" alt="首页资料库、收藏标记和独立搜索按钮">
   &nbsp;
-  <img src="assets/queue.png" width="29%" alt="播放列表显示来源、当前项和待播顺序">
+  <img src="assets/queue.png" width="30%" alt="播放列表显示来源、当前项和待播顺序">
   &nbsp;
-  <img src="assets/favorites.png" width="29%" alt="收藏页和底部迷你播放条">
+  <img src="assets/favorites.png" width="30%" alt="收藏页和底部迷你播放条">
 </p>
 <p align="center"><sub>本地资料库　/　播放队列　/　收藏与迷你播放条</sub></p>
 
+## v2.1.021 操作指南
+
+截图来自 v2.1.021 的模拟器演示，播放列表展示的是队列操作，未显示播放画面。可下载的版本以 [Releases](https://github.com/HarmoSODA/HyperVideo-release/releases) 中附带 APK 的条目为准。
+
+- **导入**　点首页或「本地视频」右上角的 **＋**，选择视频或文件夹。
+- **搜索**　点悬浮底栏右侧的放大镜，在当前页面输入关键词。进入设置时，底栏只保留三个页签。
+- **查看新版本**　打开「设置 → 关于 → 手动查看新版本」，通过外部应用访问 GitHub。此版本已移除应用内联网检查、下载和安装更新的功能。
+
 ## 为什么做
 
-用手机相册播放本地视频时，常会遇到三个问题：
+用手机相册播放本地视频时，我常遇到下面这些问题。
 
 - **播完不知道下一条放什么** 系统播放器按文件夹或文件名找下一条。同一个视频既在课程目录里，又在「考前复习」收藏夹里，播放器分不清我想接着看哪一组。
 - **插看一段，原来的顺序就乱了** 想临时看另一段，只能清空当前列表，或者让同一个视频重复播放。
 - **不想留下观看记录的视频没地方放** 想隐藏的视频照样出现在最近播放和续播列表里。
-- **手势控制、画面调节功能不全** 本地默认播放器手势调节控制亮度音量功能、倍速播放、画面颠倒调节功能不够全。
+- **看演示时来回调播放参数很麻烦** 想用手势调亮度和音量，放慢动作，再把画面左右镜像。
 
 
 ## 一分钟体验跨列表插播
 
-1. 在 [Releases](https://github.com/HarmoSODA/HyperVideo-release/releases/latest) 的 **Assets** 下载 `.apk` 并安装。首次打开后，在「本地视频」添加一个有三段视频的文件夹。
+1. 在 [Releases](https://github.com/HarmoSODA/HyperVideo-release/releases/latest) 的 **Assets** 下载 `.apk` 并安装。首次打开后，点「本地视频」右上角的 **＋ → 选择文件夹**，添加一个有三段视频的文件夹。
 2. 假设文件夹里依次是 A、B、C。只把 C 加入一个新收藏夹，然后回到文件夹播放 A。
 3. A 播完前收起播放器，从新收藏夹点 C，选择「下一部插播」。打开播放列表，顺序应为 **A → C → B**：C 提前播放，B 仍然保留，末尾也不会多出一个 C。
 
